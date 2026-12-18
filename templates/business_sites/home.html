@@ -1,0 +1,36 @@
+{% extends "business_sites/base.html" %}
+{% load static %}
+{% block title %}{{ site.title }}: {{ site.hero }}{% endblock %}
+{% block content %}
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <h1>{{ site.hero }}</h1>
+      <p class="lead">{{ site.description }}</p>
+      <a class="btn" href="{% url 'catalog' %}">{{ site.labels.cta }}</a>
+    </div>
+    <figure class="map" data-picker>
+      <svg viewBox="0 0 520 300" role="img" aria-label="Toshkent, Samarqand, Buxoro va Xiva marshruti">
+        <path d="M18 120l60-58 90-24 110 6 90-30 80 34 50 60-30 70-120 40-110 40-120 10-80-50z" fill="#ead7b0"/>
+        <path class="route" d="M450 92 C 400 130, 360 150, 330 168 S 250 196, 220 196 S 120 160, 90 120"/>
+        <g class="city" data-pick="0" tabindex="0"><circle cx="450" cy="92" r="12"/><text x="450" y="70">Toshkent</text></g>
+        <g class="city" data-pick="1" tabindex="0"><circle cx="330" cy="168" r="12"/><text x="330" y="146">Samarqand</text></g>
+        <g class="city" data-pick="2" tabindex="0"><circle cx="220" cy="196" r="12"/><text x="220" y="230">Buxoro</text></g>
+        <g class="city" data-pick="3" tabindex="0"><circle cx="90" cy="120" r="12"/><text x="90" y="98">Xiva</text></g>
+      </svg>
+      <figcaption>
+        <div data-panel="0" hidden><b>Toshkent.</b> Safar shu yerdan boshlanadi: Chorsu bozori, metro bekatlari, Hazrati Imom. <a href="{% url 'contact' %}?destination=Toshkent">Shu yo‘nalishni so‘rash</a></div>
+        <div data-panel="1"><b>Samarqand, poyezdda 2 soat.</b> Registon, Shohi Zinda, Bibixonim. Xaritada shaharni tanlang. <a href="{% url 'contact' %}?destination=Samarqand">Shu yo‘nalishni so‘rash</a></div>
+        <div data-panel="2" hidden><b>Buxoro, Samarqanddan 1,5 soat.</b> Poi Kalon, Ark, Labi hovuz atrofida kechki choy. <a href="{% url 'contact' %}?destination=Buxoro">Shu yo‘nalishni so‘rash</a></div>
+        <div data-panel="3" hidden><b>Xiva, tun poyezdida.</b> Ichan qal’a ichida tunash va qal’a devorida quyosh botishi. <a href="{% url 'contact' %}?destination=Xiva">Shu yo‘nalishni so‘rash</a></div>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+<section class="wrap block">
+  <div class="block-head"><h2>Turlar</h2><p>Narx bir kishi uchun.</p></div>
+  {% include "business_sites/_items.html" %}
+</section>
+{% include "business_sites/_faq.html" %}
+{% include "business_sites/_visit.html" %}
+{% endblock %}

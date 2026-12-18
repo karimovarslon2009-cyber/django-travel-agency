@@ -1,0 +1,45 @@
+"""Sayohat agentligi: boshlang‘ich matn, katalog va savol-javoblar.
+
+Admin panelda profil, katalog yoki savollar kiritilsa, saytda o‘shalar ko‘rinadi.
+Narxlar namuna sifatida berilgan: ishga tushirishdan oldin haqiqiysiga almashtiring.
+"""
+
+# items: (nomi, tavsifi, narxi, bo‘limi, qisqa ma’lumot)   faq: (savol, javob)
+SITE = {'slug': 'travel-agency',
+ 'title': 'Sayohat agentligi',
+ 'category': 'O‘zbekiston bo‘ylab va xorijga turlar',
+ 'color': '#127b84',
+ 'hero': 'Toshkentdan Xivagacha bitta chiptada',
+ 'description': 'Samarqand, Buxoro va Xiva bo‘ylab tayyor marshrutlar, xorijiy dam olish va vizali yordam. Mehmonxona, poyezd va gid bir joyda.',
+ 'phone': '+998 90 000 00 00',
+ 'address': 'Toshkent shahri',
+ 'hours': 'Dushanba–shanba, 09:00–19:00',
+ 'fonts': 'family=Big+Shoulders+Display:wght@600;800&family=Atkinson+Hyperlegible:wght@400;700',
+ 'payments': True,
+ 'has_script': False,
+ 'labels': {'catalog': 'Turlar',
+            'cta': 'Tur tanlash',
+            'item': 'Joy so‘rash',
+            'contact': 'Safaringizni rejalashtiramiz',
+            'contact_text': 'Yo‘nalish, sana va kishilar sonini yozing. Menejer narx va dastur bilan bog‘lanadi.',
+            'catalog_text': 'Narx bir kishi uchun, mehmonxona va transport bilan. Aviachiptalar alohida.',
+            'details': 'Safar',
+            'submit': 'So‘rovni yuborish',
+            'faq': 'Ko‘p so‘raladigan savollar',
+            'visit': 'Ofisga kelib, choy ustida rejalashtiramiz',
+            'visit_text': 'Pasport va viza bo‘yicha savollarga ham javob beramiz.',
+            'search': 'Shahar yoki davlat...',
+            'note': ''},
+ 'items': [('Samarqand bir kunda',
+            'Registon, Shohi Zinda, Go‘ri Amir. Afrosiyob poyezdi bilan.',
+            '1 200 000 so‘m',
+            'O‘zbekiston',
+            '1 kun, gid bilan'),
+           ('Buxoro va Samarqand', 'Ikki shahar, mehmonxona, gid va poyezd.', '3 400 000 so‘m', 'O‘zbekiston', '3 kun'),
+           ('Buyuk Ipak yo‘li', 'Samarqand, Buxoro, Xiva. Tun poyezdi va karvonsaroy mehmonxonalari.', '7 900 000 so‘m', 'O‘zbekiston', '6 kun'),
+           ('Chimgan va Chorvoq', 'Tog‘ havosi, kanatka, suv bo‘yi.', '600 000 so‘m', 'O‘zbekiston', '1 kun'),
+           ('Istanbul', 'Aviachipta bilan, markazdagi mehmonxona.', '9 500 000 so‘m', 'Xorij', '5 kun'),
+           ('Dubay', 'Oila uchun, nonushta bilan.', '12 800 000 so‘m', 'Xorij', '6 kun')],
+ 'faq': [('Narxga nimalar kiradi?', 'Mehmonxona, transport (poyezd yoki mashina), gid va muzeylarga kirish. Ovqat dasturda alohida yozilgan.'),
+         ('To‘lov qanday?', '30% oldindan joy band qilish uchun, qolgani safardan 7 kun oldin.'),
+         ('Safarni bekor qilsam-chi?', '14 kun oldin bekor qilsangiz, oldindan to‘lov to‘liq qaytariladi.')]}
